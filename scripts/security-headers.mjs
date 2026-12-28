@@ -18,7 +18,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const dist = (file) => fileURLToPath(new URL(`../dist/${file}`, import.meta.url))
-const PAGES = ['index.html', 'privacy.html']
+const PAGES = ['index.html', 'privacy.html', '404.html'] // the section pages (work.html...) are copies of index.html
 
 const hashes = new Set()
 for (const page of PAGES) {

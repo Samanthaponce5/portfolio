@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Page not found · Samantha</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!--
+      Served, with a 404 status, for any address the site doesn't have
+      (Cloudflare Pages and Vercel both pick up a top-level 404.html).
+      Every path in it is absolute, as it can be served at any depth.
+    -->
+    <script>
+      try {
+        var saved = JSON.parse(localStorage.getItem('display-settings'))
+        if (saved && saved.appearance === 'light') document.documentElement.dataset.theme = 'light'
+      } catch (error) {
+        /* The Dark theme. */
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1721;
+        --text: #eef7f6;
+        --muted: #a9bdc1;
+        --accent: #aeded1;
+        --on-accent: #0b1721;
+      }
+
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --bg: #f6f5f0;
+        --text: #152a2f;
+        --muted: #3d565b;
+        --accent: #224f4b;
+        --on-accent: #f6f5f0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        display: grid;
+        align-content: center;
+        min-height: 100svh;
+        max-width: 36rem;
+        margin: 0 auto;
+        padding: 3rem max(1.25rem, env(safe-area-inset-left)) 4rem max(1.25rem, env(safe-area-inset-right));
+      }
+
+      .code {
+        margin: 0 0 0.75rem;
+        color: var(--accent);
+        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      p {
+        margin: 0 0 2rem;
+        color: var(--muted);
+      }
+
+      .home {
+        justify-self: start;
+        padding: 0.75rem 1.25rem;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--on-accent);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .home:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      nav {
+        margin-top: 2.5rem;
+        font-size: 0.9375rem;
+        color: var(--muted);
+      }
+
+      nav a {
+        color: var(--accent);
+        text-underline-offset: 0.2em;
+      }
+
+      @media (forced-colors: active) {
+        .home {
+          border: 1px solid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code">404 · Page not found</p>
+      <h1>There’s nothing at this address.</h1>
+      <p>The link may be mistyped, or the page may have moved.</p>
+      <a class="home" href="/">Back to the homepage</a>
+      <nav aria-label="Sections">
+        Or go straight to <a href="/work">Work</a>, <a href="/about">About</a>, <a href="/experience">Experience</a> or
+        <a href="/contact">Contact</a>.
+      </nav>
+    </main>
+  </body>
+</html>

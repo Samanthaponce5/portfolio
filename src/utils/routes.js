@@ -3,7 +3,8 @@
  * /contact), so the address bar reads cleanly and a link to a section
  * can be shared. It is still one page: following a section link scrolls
  * to it without loading anything (see hooks/useSectionRoutes.js), and the
- * host serves the same page at each of these paths (see vercel.json).
+ * host serves the same page at each of these paths (see scripts/prerender.mjs
+ * and vercel.json). Any other path gets public/404.html.
  *
  * index.html has its own copy of the home-page test, so the intro can be
  * skipped before anything paints when the page opens at a section.
