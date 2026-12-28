@@ -1,18 +1,18 @@
+import { useRef } from 'react'
 import { Card, IconTile, Section } from '../../components/ui'
 import { about } from '../../content/content'
 import { useCountUp } from '../../hooks/useCountUp'
-import { useInView } from '../../hooks/useInView'
 import { useIntroDone } from '../../hooks/useIntroDone'
-import { useHydrated } from '../../hooks/useHydrated'
 import { useReducedMotion } from '../../hooks/useReducedMotion'
+import { useScrolledIntoView } from '../../hooks/useScrolledIntoView'
 import { cx } from '../../utils/cx'
 import styles from './About.module.css'
 
 const STAGGER_MS = 90
 
 /*
- * One highlight. A number counts up the first time the highlights are
- * seen; a word fades up instead. An invisible copy of the final number
+ * One highlight, always showing its final value until it is scrolled to.
+ * Then a number counts up and a word fades up, once. An invisible copy of the final number
  * holds its space, so nothing moves the layout, and screen readers get
  * the final number only.
  */
@@ -52,14 +52,17 @@ function Highlight({ stat, index, start, reduced }) {
  * bring, where I'm growing and how I work.
  */
 export function About() {
-  const [statsRef, statsSeen] = useInView({ once: true, threshold: 0.4 })
+  const statsRef = useRef(null)
   const introDone = useIntroDone()
   const reduced = useReducedMotion()
-  const hydrated = useHydrated()
-  // Wait for the intro too, in case the page opens with the highlights already on screen behind it.
-  const start = statsSeen && introDone
-  // The words wait hidden until then (only in the browser, and not with reduced motion), then fade up once.
-  const phase = hydrated && !reduced ? (start ? 'in' : 'waiting') : undefined
+  /*
+   * The final values show from the first paint. The count-up plays only
+   * for someone who scrolls the highlights into view (they flip to 0 as
+   * they come on screen, then count): not if they were on screen when the
+   * page opened, and never with reduced motion. It waits for the intro.
+   */
+  const start = useScrolledIntoView(statsRef, { enabled: !reduced }) && introDone
+  const phase = start && !reduced ? 'in' : undefined
 
   return (
     <Section

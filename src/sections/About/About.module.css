@@ -78,11 +78,7 @@
   justify-self: end;
 }
 
-/* The words wait, then fade up once, in turn. */
-.stats[data-phase='waiting'] .statWord {
-  opacity: 0;
-}
-
+/* When scrolled to, the words fade up once, in turn, as the numbers count. */
 .stats[data-phase='in'] .statWord {
   animation: highlight-rise 640ms var(--ease-out) var(--delay) both;
 }
