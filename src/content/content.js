@@ -281,9 +281,9 @@ export const consent = {
 }
 
 export const footer = {
-  note: `Designed and built by ${site.name}`, // followed by a small spinning heart (Footer.jsx)
+  note: `Designed and directed by ${site.name}`, // followed by a small spinning heart (Footer.jsx)
   /* How the site itself is made: the engineering a visitor can't see. */
-  built: 'Hand-built with React and React Three Fiber: prerendered for a fast first paint, usable by keyboard, with adjustable text size, contrast and motion.',
+  built: 'Built with AI assistance, using React and React Three Fiber. Prerendered for a fast first paint, usable by keyboard, with adjustable text size, contrast and motion.',
   privacy: 'Privacy',
   cookieSettings: 'Cookie settings',
   backToTop: 'Back to top',
