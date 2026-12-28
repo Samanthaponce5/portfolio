@@ -132,6 +132,17 @@ export const about = {
   ],
 }
 
+/*
+ * TODO (Samantha): name the AI feature you shipped, in a few plain words,
+ * so the "AI and tooling" blurb gives one concrete example instead of a
+ * vague claim. Write it to follow "I shipped ...", and say what it does
+ * for the user, e.g. 'a feature that <does what> for <whom>'.
+ *
+ * Until this is filled in, the blurb leaves the claim out, so nothing
+ * half-written shows on the site.
+ */
+const AI_FEATURE = ''
+
 export const skills = {
   eyebrow: 'What I do',
   title: 'Front-end first, comfortable across the stack.',
@@ -156,7 +167,9 @@ export const skills = {
       id: 'ai-tooling',
       icon: 'gear',
       title: 'AI and tooling',
-      description: 'I’ve shipped an AI-powered feature, and I use AI every day to prototype, build and debug.',
+      description: AI_FEATURE
+        ? `I shipped ${AI_FEATURE}, and I use AI every day to prototype, build and debug.`
+        : 'I use AI every day to prototype, build and debug.',
       tags: ['AI features', 'Prototyping', 'Developer workflows'],
     },
   ],
