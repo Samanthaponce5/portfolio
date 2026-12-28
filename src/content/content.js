@@ -44,7 +44,7 @@ export const hero = {
     { label: 'Node.js', icon: 'server' },
     { label: 'HTML & CSS', icon: 'layers' },
   ],
-  primaryAction: { label: 'View skills', href: '/work' },
+  primaryAction: { label: 'See my work', href: '/experience' },
 }
 
 /* Text and settings used inside the 3D desk scene. */

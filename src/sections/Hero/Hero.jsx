@@ -47,7 +47,7 @@ export function Hero() {
           </ul>
 
           <div className={styles.actions}>
-            <Button href={hero.primaryAction.href} iconEnd={<ArrowRightIcon className={styles.arrow} />} data-track="click_view_skills">
+            <Button href={hero.primaryAction.href} iconEnd={<ArrowRightIcon className={styles.arrow} />} data-track="click_see_my_work">
               {hero.primaryAction.label}
             </Button>
           </div>

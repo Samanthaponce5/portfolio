@@ -14,4 +14,9 @@ describe('Hero', () => {
     expect(screen.getByText(hero.role)).toBeInTheDocument()
     expect(screen.getByText(hero.tagline)).toBeInTheDocument()
   })
+
+  it('sends the main button to the Experience section', () => {
+    render(<Hero />)
+    expect(screen.getByRole('link', { name: hero.primaryAction.label })).toHaveAttribute('href', '/experience')
+  })
 })
