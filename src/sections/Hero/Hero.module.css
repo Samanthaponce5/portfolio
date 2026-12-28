@@ -70,9 +70,14 @@
   text-wrap: balance;
 }
 
-/* Left out on phones so the button and desk get the first screen. */
+/* The one-line pitch, on every screen size. */
 .tagline {
-  display: none;
+  max-width: 22em;
+  margin-top: var(--space-3);
+  color: color-mix(in srgb, var(--color-text) 86%, transparent);
+  font-size: var(--text-base);
+  line-height: 1.4;
+  text-wrap: balance;
 }
 
 /*
@@ -117,14 +122,12 @@
   margin-bottom: var(--space-2);
 }
 
-/* Tablet: same stack, with the tagline and a taller stage. */
+/* Tablet: same stack, with a larger tagline and a taller stage. */
 @media (min-width: 48rem) {
   .tagline {
-    display: block;
+    max-width: none;
     margin-top: var(--space-4);
-    color: color-mix(in srgb, var(--color-text) 86%, transparent);
     font-size: var(--text-lg);
-    line-height: 1.4;
   }
 
   .role {

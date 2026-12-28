@@ -28,7 +28,6 @@ export const hero = {
   /* The big heading. The full name stays in the page title, the navbar logo and search results. */
   title: 'Sam',
   role: 'Front-End Software Engineer',
-  /* Shown on tablet and desktop only, to keep the phone hero compact. */
   tagline: 'I build and upgrade production React apps.',
   /* The core tools, at a glance. Each skill appears once on the site: the rest are under What I do. `icon` names one in components/ui/icons.jsx. */
   toolsLabel: 'Tools I use most',
