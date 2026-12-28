@@ -227,10 +227,10 @@ visitors did:
 | Event | What the visitor did |
 | --- | --- |
 | `click_logo_home` | Clicked the SP logo |
-| `click_nav_skills`, `click_nav_about`, `click_nav_experience`, `click_nav_contact` | Clicked a section in the menu (desktop bar or phone menu) |
+| `click_nav_work`, `click_nav_about`, `click_nav_experience`, `click_nav_contact` | Clicked a section in the menu (desktop bar or phone menu) |
 | `open_mobile_menu` | Opened the phone menu |
 | `click_view_skills` | Clicked "View skills" in the hero |
-| `reached_skills`, `reached_about`, `reached_experience`, `reached_contact` | Reached a section (first time per visit, by scrolling or a link) |
+| `reached_work`, `reached_about`, `reached_experience`, `reached_contact` | Reached a section (first time per visit, by scrolling or a link) |
 | `switch_to_light_mode`, `switch_to_dark_mode` | Used the theme switch |
 | `open_display_settings` | Opened Display settings (button or phone menu) |
 | `apply_display_settings` | Applied Display settings (with `text_size`, `contrast`, `motion`) |

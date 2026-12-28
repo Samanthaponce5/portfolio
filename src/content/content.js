@@ -18,7 +18,7 @@ export const site = {
  * phones; the rest live in the menu there.
  */
 export const nav = [
-  { id: 'work', label: 'Skills', pinned: true },
+  { id: 'work', label: 'Work', pinned: true },
   { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
   { id: 'contact', label: 'Contact' },

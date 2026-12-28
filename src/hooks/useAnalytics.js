@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { nav } from '../content/content'
 import { startAnalytics, track, trackClicks } from '../utils/analytics'
 
-/* Sections by the names visitors see in the menu (the Work section is "Skills"). */
+/* Sections by the names visitors see in the menu. */
 const SECTION_NAMES = Object.fromEntries(nav.map((item) => [item.id, item.label.toLowerCase()]))
 
 /**
