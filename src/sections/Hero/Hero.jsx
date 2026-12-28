@@ -26,8 +26,11 @@ export function Hero() {
 
       <Container wide className={styles.layout}>
         <div className={styles.intro}>
-          <h1 id="hero-heading" className={styles.name}>
-            {hero.title}
+          <h1 id="hero-heading" className={styles.heading}>
+            <span className={styles.fullName}>{hero.fullName}</span>{' '}
+            <span className={styles.name} aria-hidden="true">
+              {hero.title}
+            </span>
           </h1>
 
           <p className={styles.role}>{hero.role}</p>

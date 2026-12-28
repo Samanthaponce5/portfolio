@@ -25,8 +25,13 @@ export const nav = [
 ]
 
 export const hero = {
-  /* The big heading. The full name stays in the page title, the navbar logo and search results. */
+  /*
+   * The big display word, and the full name over it. The full name is the
+   * heading's text (what screen readers, search engines and résumé parsers
+   * read); the big word is only how it looks.
+   */
   title: 'Sam',
+  fullName: 'Samantha Ponce',
   role: 'Front-End Software Engineer',
   tagline: 'I build and upgrade production React apps.',
   /* The core tools, at a glance. Each skill appears once on the site: the rest are under What I do. `icon` names one in components/ui/icons.jsx. */

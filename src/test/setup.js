@@ -1,7 +1,8 @@
 /*
  * Fills in the browser features jsdom leaves out, so components render as
  * they do on the site: IntersectionObserver (scroll reveals, the nav's
- * current section), matchMedia (reduced motion) and the modal <dialog>.
+ * current section), ResizeObserver (the hero's 3D stage), matchMedia
+ * (reduced motion) and the modal <dialog>.
  */
 import '@testing-library/jest-dom/vitest'
 import { cleanup } from '@testing-library/react'
@@ -16,6 +17,12 @@ class IntersectionObserverStub {
   }
 }
 window.IntersectionObserver ??= IntersectionObserverStub
+
+window.ResizeObserver ??= class ResizeObserverStub {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+}
 
 window.matchMedia ??= (query) => ({
   matches: false,
